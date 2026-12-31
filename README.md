@@ -1,5 +1,7 @@
 # 📊 Sentiment Analysis App
 
+**🔗 [Live demo](https://sentiment-analysis-gs.streamlit.app/)**
+
 A simple **Machine Learning web application** that predicts the **sentiment of text** as **Positive, Negative, Neutral, or Irrelevant**.
 The application is built using **Python, Machine Learning, and Streamlit** to provide an interactive user interface.
 
